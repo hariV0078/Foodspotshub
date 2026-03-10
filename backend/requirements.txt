@@ -1,0 +1,7 @@
+crewai
+langchain-google-genai
+requests
+python-dotenv
+langchain
+fastapi
+uvicorn
